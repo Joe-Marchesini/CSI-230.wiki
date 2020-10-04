@@ -1,0 +1,1 @@
+Created git repo CSI-230 and uploaded [hello.sh](https://github.com/Joe-Marchesini/CSI-230/blob/master/hello.sh) to it.
